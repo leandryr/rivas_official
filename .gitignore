@@ -1,0 +1,19 @@
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.idea/
+.vscode/
+*.code-workspace
+
+# Logs and cache
+*.log
+*.cache
+/cache/
+/tmp/
+
+# Archives / bundles
+*.zip
+*.tar
+*.tar.gz

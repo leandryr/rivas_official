@@ -1,0 +1,7 @@
+{
+  "name": "rivas/stripe",
+  "description": "Rivas Stripe payment gateway for PrestaShop 9.x",
+  "require": {
+    "stripe/stripe-php": "^10.0"
+  }
+}
